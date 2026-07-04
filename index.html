@@ -100,7 +100,7 @@ button{
 <textarea id="input"
 placeholder="พิมพ์ข้อความที่ต้องการแก้..."></textarea>
 
-<button class="ai">
+<button class="ai" onclick="fixText()">
 🤖 แก้ข้อความด้วย AI
 </button>
 
@@ -112,12 +112,8 @@ placeholder="พิมพ์ข้อความที่ต้องการ�
 💬 ส่งเข้า LINE
 </button>
 
-<div class="result">
-<b>ผลลัพธ์</b>
-
-<hr>
-
-ข้อความที่แก้ไขแล้วจะแสดงที่นี่
+<div class="result" id="result">
+ผลลัพธ์จะแสดงที่นี่
 </div>
 
 </div>
